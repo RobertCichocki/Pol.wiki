@@ -15,9 +15,9 @@
 * BD_Data_Powstania
   * Item - CreationDate - VBRP.ERDAT
 * BD_Data_dokumentu_faktury
-  * Header - BilllingDocumentDate VBRK.FKDAT
+  * Header - BilllingDocumentDate VBRK.FKDAT :+1: 
 * BD_Data_dokumentu_faktury_z_pozycji
-  * Item - BillingDocumentDate - VBRK.FKDAT
+  * Item - BillingDocumentDate - VBRK.FKDAT :+1: 
 
 ***
 ---DD---
