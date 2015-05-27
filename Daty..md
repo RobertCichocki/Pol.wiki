@@ -1,7 +1,10 @@
 ---SD---
 * SD_Data_zadania
+  * SD_RequestedDeliveryDate VBAK.VDATU
 * SD_Data_dokumentu_zlecenia_z_pozycji
+  * SalesDocumentDate VBAK.AUDAT
 * SD_Data_powstania_pozycji
+  * SD_CreationDate VBAP.ERDAT
 * SD_Data_powstania 
   * SALESDOCUMENTHEADER_PRO - CreationDate- VBAK.ERDAT
 * SD_Data_dokumentu 
