@@ -3,9 +3,9 @@
 * SD_Data_dokumentu_zlecenia_z_pozycji
 * SD_Data_powstania_pozycji
 * SD_Data_powstania 
-  * SALESDOCUMENTHEADER_PRO - CreationDate-
+  * SALESDOCUMENTHEADER_PRO - CreationDate- VBAK.ERDAT
 * SD_Data_dokumentu 
-  * SALESDOCUMENTHEADER_PRO - SalesDocumentDate
+  * SALESDOCUMENTHEADER_PRO - SalesDocumentDate - VBAK.AUDAT
 
 ***
 ---BD---
