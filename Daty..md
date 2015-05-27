@@ -2,8 +2,10 @@
 * SD_Data_zadania
 * SD_Data_dokumentu_zlecenia_z_pozycji
 * SD_Data_powstania_pozycji
-* SD_Data_powstania
-* SD_Data_dokumentu
+* SD_Data_powstania 
+* * SALESDOCUMENTHEADER_PRO - CreationDate-
+* SD_Data_dokumentu 
+* * SALESDOCUMENTHEADER_PRO - SalesDocumentDate
 
 ***
 ---BD---
