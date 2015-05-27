@@ -22,9 +22,9 @@
 ***
 ---DD---
 * DD_Data_Powstania
-  *CreationDate - LIPS.ERDAT
+  * CreationDate - LIPS.ERDAT
 * DD_Data_doreczenia
-  *ActualGooodsMovementDate - LIKP.WADAT_IST
+  * ActualGooodsMovementDate - LIKP.WADAT_IST
 * DD_Data_dostawy
   * DeliveryDate LIKP.LFDAT
 * DD_Planowana_data_dostawy
