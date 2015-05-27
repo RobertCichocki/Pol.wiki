@@ -10,6 +10,7 @@
 * BD_Data_Powstania
 * BD_Data_dokumentu_faktury
 * BD_Data_dokumentu_faktury_z_pozycji
+
 ***
 ---DD---
 * DD_Data_Powstania
@@ -17,6 +18,7 @@
 * DD_Data_dostawy
 * DD_Planowana_data_dostawy
 * DD_Data_zwrotu
+
 ***
 ---Pełen obieg---
 * RM_Data_Dokumentu_Materialowego
