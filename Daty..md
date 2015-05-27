@@ -4,9 +4,6 @@
 * SD_Data_powstania_pozycji
 * SD_Data_powstania
 * SD_Data_dokumentu
-
-***
-
 ***
 ---BD---
 * BD_Data_Powstania
