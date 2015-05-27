@@ -1,14 +1,14 @@
 ---SD---
 * SD_Data_zadania
-  * SD_RequestedDeliveryDate VBAK.VDATU
+  * SD_RequestedDeliveryDate VBAK.VDATU :+1: 
 * SD_Data_dokumentu_zlecenia_z_pozycji
-  * SalesDocumentDate VBAK.AUDAT
+  * SalesDocumentDate VBAK.AUDAT :+1: 
 * SD_Data_powstania_pozycji
   * SD_CreationDate VBAP.ERDAT
 * SD_Data_powstania 
-  * SALESDOCUMENTHEADER_PRO - CreationDate- VBAK.ERDAT
+  * SALESDOCUMENTHEADER_PRO - CreationDate- VBAK.ERDAT :+1: 
 * SD_Data_dokumentu 
-  * SALESDOCUMENTHEADER_PRO - SalesDocumentDate - VBAK.AUDAT
+  * SALESDOCUMENTHEADER_PRO - SalesDocumentDate - VBAK.AUDAT :+1: 
 
 ***
 ---BD---
