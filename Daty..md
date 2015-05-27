@@ -5,7 +5,7 @@
 * SD_Data_powstania 
   * SALESDOCUMENTHEADER_PRO - CreationDate-
 * SD_Data_dokumentu 
-* * SALESDOCUMENTHEADER_PRO - SalesDocumentDate
+  * SALESDOCUMENTHEADER_PRO - SalesDocumentDate
 
 ***
 ---BD---
