@@ -4,7 +4,8 @@ GJAHR - Rok
 VBELN - Billing Document  
 * Sales Document
   * VBEL2 - Sales Document  
-  * POSN2 - Sales Document item  
+  * POSN2 - Sales Document item     
+
 EBELN - Purchasing document  
 
 
