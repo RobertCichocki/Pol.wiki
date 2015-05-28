@@ -5,8 +5,8 @@ VBELN - Billing Document
 * Sales Document
   * VBEL2 - Sales Document  
   * POSN2 - Sales Document item     
-
-EBELN - Purchasing document  
-
+* Purchasing Document
+  * EBELN - Purchasing document  
+  * EBELP - Purchasing document item  
 
 
